@@ -9,4 +9,5 @@ This setup walks you through preparing GTA V for LSPDFR and essential plugins to
 3. Open `lspdfr.ini` and set:
    - `Main.PreloadAllModels = false`
 4. Launch GTA V using Rage Plugin Hook to verify the installation
-5. Download the latest version of ViewPointV
+5. Download the lastest version of `AsiLoader`, `ScriptHookV` and `ScriptHookVDotNet Nightly`
+6. Download the latest version of ViewPointV
